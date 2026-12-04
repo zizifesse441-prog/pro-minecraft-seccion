@@ -155,4 +155,4 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Minecraft · Actualizado 2026-12-03 · Compartido bajo licencia MIT*
+*Minecraft · Actualizado 2026-12-04 · Compartido bajo licencia MIT*
